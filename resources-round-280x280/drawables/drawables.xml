@@ -1,0 +1,4 @@
+<drawables>
+    <!-- Larger start screen logo for 280x280 screens (tactix Delta). Replaces SplashLogo only. -->
+    <bitmap id="SplashLogo" filename="splash_logo.png" dithering="none"/>
+</drawables>

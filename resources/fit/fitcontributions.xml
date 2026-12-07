@@ -1,0 +1,14 @@
+<resources>
+    <!-- Session-level developer fields written by SessionRecorder on save.
+         ids must match the FIELD_* constants in source/platform/SessionRecorder.mc. -->
+    <fitContributions>
+        <fitField id="0" displayInActivitySummary="true" sortOrder="0" precision="0"
+                  dataLabel="@Strings.FitScoreLabel" unitLabel="@Strings.FitScoreUnits"/>
+        <fitField id="1" displayInActivitySummary="true" sortOrder="1" precision="0"
+                  dataLabel="@Strings.FitSetsUsLabel" unitLabel="@Strings.FitSetsUnits"/>
+        <fitField id="2" displayInActivitySummary="true" sortOrder="2" precision="0"
+                  dataLabel="@Strings.FitSetsThemLabel" unitLabel="@Strings.FitSetsUnits"/>
+        <fitField id="3" displayInActivitySummary="true" sortOrder="3" precision="0"
+                  dataLabel="@Strings.FitResultLabel" unitLabel="@Strings.FitResultUnits"/>
+    </fitContributions>
+</resources>

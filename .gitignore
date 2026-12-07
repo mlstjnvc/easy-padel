@@ -1,0 +1,17 @@
+# Build output
+bin/
+
+# Signing keys — never commit
+developer_key.*
+*.der
+*.pem
+
+# Editor / OS
+.DS_Store
+.vscode/
+*.swp
+
+.claude
+
+# Claude Code personal settings
+.claude/settings.local.json

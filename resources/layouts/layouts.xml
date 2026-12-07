@@ -1,0 +1,5 @@
+<jsonDataResources>
+    <!-- Match-screen geometry. Override per screen size by placing a full copy in
+         resources-round-WxH/layouts/match_layout.json (see docs/LAYOUT.md). -->
+    <jsonData id="MatchLayout" filename="match_layout.json"/>
+</jsonDataResources>

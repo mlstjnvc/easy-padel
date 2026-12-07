@@ -1,0 +1,36 @@
+{
+  "split":   { "orientation": "vertical", "divider": 0.5, "start": 0.23, "end": 0.58 },
+  "sides":   { "left": "US", "right": "THEM" },
+
+  "clock":   { "y": 0.11,  "font": "small" },
+  "marker":  { "y": 0.195, "font": "xtiny" },
+
+  "label":   { "y": 0.26,  "x": 0.14, "font": "xtiny", "underlineGap": 0.004, "underlineThickness": 0.008 },
+  "serve":   { "placement": "inner", "gap": 0.035, "radius": 0.022 },
+  "points":  { "y": 0.46,  "x": 0.42, "font": "numberHot", "textFont": "large" },
+
+  "setsLabel":   { "font": "xtiny" },
+  "setsDivider": { "y": 0.68, "start": 0.25, "end": 0.75 },
+  "sets":        { "y": 0.74, "x": 0.82, "font": "tiny", "spacing": 0.08 },
+
+  "elapsed": { "y": 0.84,  "font": "small" },
+  "status":  { "y": 0.925, "font": "xtiny", "dotGap": 0.03, "dotRadius": 0.014 },
+
+  "summaryTitle":     { "y": 0.24, "font": "medium" },
+  "summaryScore":     { "y": 0.40, "font": "medium" },
+  "summaryDuration":  { "y": 0.54, "font": "small" },
+  "summaryHintSave":  { "y": 0.72, "font": "xtiny" },
+  "summaryHintOther": { "y": 0.80, "font": "xtiny" },
+
+  "splashTitle":  { "y": 0.17, "font": "medium" },
+  "splashLogo":   { "y": 0.50 },
+  "splashAuthor": { "y": 0.84, "font": "small" },
+
+  "colors":  {
+    "bg": "000000", "fg": "FFFFFF", "divider": "555555",
+    "serve": "FFFF00", "paused": "AAAAAA", "rec": "FF0000",
+    "label": "FF884D", "underline": "FF884D",
+    "setsLabel": "FFFFFF", "sets": "AAFFAA",
+    "splashBg": "005500", "splashText": "FFFFFF"
+  }
+}

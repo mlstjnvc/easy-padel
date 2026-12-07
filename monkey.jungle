@@ -1,0 +1,4 @@
+project.manifest = manifest.xml
+
+# Tests live in test/ and are annotated (:test); the compiler strips them from non-test builds.
+base.sourcePath = source;test

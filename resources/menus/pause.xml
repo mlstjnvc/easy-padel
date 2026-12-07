@@ -1,0 +1,12 @@
+<menus>
+    <menu2 id="PauseMenu" title="@Strings.PauseTitle">
+        <menu-item id="resume" label="@Strings.PauseResume"/>
+        <menu-item id="endMatch" label="@Strings.PauseEndMatch"/>
+        <menu-item id="discard" label="@Strings.PauseDiscard"/>
+    </menu2>
+    <menu2 id="SummaryMenu" title="@Strings.SummaryMenuTitle">
+        <menu-item id="save" label="@Strings.SummaryMenuSave"/>
+        <menu-item id="backToMatch" label="@Strings.SummaryMenuBack"/>
+        <menu-item id="discard" label="@Strings.SummaryMenuDiscard"/>
+    </menu2>
+</menus>

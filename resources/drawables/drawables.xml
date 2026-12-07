@@ -1,0 +1,5 @@
+<drawables>
+    <bitmap id="LauncherIcon" filename="launcher_icon.png" dithering="none"/>
+    <!-- Start screen logo: 130 px here; 140 px for 280x280 screens in resources-round-280x280/drawables/ -->
+    <bitmap id="SplashLogo" filename="splash_logo.png" dithering="none"/>
+</drawables>
